@@ -63,17 +63,17 @@
     },
 
     contact: {
-      whatsappNumber: '',      // digits only, with country code, e.g. 9715XXXXXXXX
+      whatsappNumber: '447828663682',      // digits only, with country code, e.g. 9715XXXXXXXX
       whatsappDefaultMessage: 'Hello REAL BOXING, I am interested in finding out more about your coaching services. Could you please provide further information?',
       email: '',
-      phoneDisplay: '',        // how the number should look, e.g. +971 5X XXX XXXX
+      phoneDisplay: '+44 7828 663682',        // how the number should look, e.g. +971 5X XXX XXXX
       location: {
         city: 'Dubai', country: 'United Arab Emirates', countryCode: 'AE',
-        venueName: '', streetAddress: '',
-        mapEmbedUrl: '',       // Google Maps → Share → Embed a map → copy only the src="…" link. The map appears once this is filled.
+        venueName: '365 FITNESS CLUB', streetAddress: '26th street - Al Quoz 4th - Dubai',
+        mapEmbedUrl: '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3612.8243884674616!2d55.228053975463254!3d25.107805277768666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69635e37052b%3A0x9d965e98a5e400f8!2s365%20FITNESS%20CLUB!5e0!3m2!1sen!2sae!4v1797430822366!5m2!1sen!2sae" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',       // Google Maps → Share → Embed a map → copy only the src="…" link. The map appears once this is filled.
         mapLink: ''
       },
-      openingHours: ''
+      openingHours: '5AM-10PM'
     },
 
     social: {

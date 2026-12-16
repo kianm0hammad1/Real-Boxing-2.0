@@ -82,7 +82,7 @@
     },
 
     booking: { provider: 'whatsapp', externalUrl: '', confirmationNote: 'An enquiry is not a confirmed booking. We will contact you to agree a time.' },
-    form: { endpoint: '' },    // form service URL — see README
+    form: { endpoint: 'https://formspree.io/f/mdaqlvpj' },    // form service URL — see README
     analytics: { provider: '', id: '', plausibleDomain: '' },
 
     /* The links in the header and footer. Each one scrolls to a section of the main page (the section's id). */

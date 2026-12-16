@@ -1,0 +1,13 @@
+# The first version of the site had separate pages. Their old addresses now lead to the matching part of the main page.
+# Netlify and Cloudflare Pages read this file automatically. Any other host ignores it and the site works the same.
+
+/about           /#about      301
+/about.html      /#about      301
+/fighters        /#fighters   301
+/fighters.html   /#fighters   301
+/fighter         /#fighters   301
+/fighter.html    /#fighters   301
+/coaching        /#coaching   301
+/coaching.html   /#coaching   301
+/clients         /#clients    301
+/clients.html    /#clients    301
